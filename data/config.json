@@ -1,0 +1,16 @@
+{
+  "start": {"cash": 500, "energy": 10, "stamina": 5, "health": 100, "attack": 1, "defense": 1, "crew": 1, "level": 1, "favors": 0},
+  "refill": {
+    "energy_seconds_low": 180, "energy_seconds_high": 300,
+    "stamina_seconds_low": 180, "stamina_seconds_high": 300,
+    "health_seconds": 180, "health_amount": 5,
+    "low_level_max": 10
+  },
+  "xp_curve": {"a": 10, "b": 40},
+  "level_up": {"skill_points": 5, "health_per_point": 10, "stamina_cost": 2},
+  "min_health_to_attack": 25,
+  "fight": {"min_chance": 0.10, "max_chance": 0.90, "cash_steal": 0.10, "crew_bonus": 2, "crew_per_level": 5},
+  "bank_fee": 0.10,
+  "racket_price_step": 0.10,
+  "class_change_favors": 50
+}

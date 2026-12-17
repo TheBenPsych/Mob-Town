@@ -1,0 +1,9 @@
+[
+  {"id": "docks", "name": "The Docks", "unlock_level": 1, "boss": "fish_eye_moretti"},
+  {"id": "little_sicily", "name": "Little Sicily", "unlock_level": 8, "boss": "sal"},
+  {"id": "bowery", "name": "The Bowery", "unlock_level": 18, "boss": "russo_brothers"},
+  {"id": "garment", "name": "Garment District", "unlock_level": 30, "boss": "iron_lou"},
+  {"id": "casino_row", "name": "Casino Row", "unlock_level": 45, "boss": "croupier"},
+  {"id": "uptown", "name": "Uptown", "unlock_level": 60, "boss": "councilman_greer"},
+  {"id": "city_hall", "name": "City Hall", "unlock_level": 80, "boss": "commissioner"}
+]

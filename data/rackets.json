@@ -1,0 +1,10 @@
+[
+  {"id": "newsstand", "name": "Newsstand", "price": 2000, "income": 50, "level": 1},
+  {"id": "shoeshine", "name": "Shoeshine Stand", "price": 6000, "income": 140, "level": 3},
+  {"id": "pawn_shop", "name": "Pawn Shop", "price": 15000, "income": 300, "level": 5},
+  {"id": "numbers_parlor", "name": "Numbers Parlor", "price": 40000, "income": 750, "level": 10},
+  {"id": "speakeasy", "name": "Speakeasy", "price": 90000, "income": 1500, "level": 15},
+  {"id": "nightclub", "name": "Nightclub", "price": 300000, "income": 4500, "level": 25},
+  {"id": "trucking", "name": "Trucking Company", "price": 750000, "income": 10000, "level": 35},
+  {"id": "casino", "name": "Casino", "price": 2000000, "income": 25000, "level": 45}
+]

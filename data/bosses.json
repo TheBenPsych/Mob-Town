@@ -1,0 +1,9 @@
+[
+  {"id": "fish_eye_moretti", "name": "\"Fish-Eye\" Moretti", "district": "docks", "health": 300, "drop": "gaff_hook", "lieutenant": "+5% Docks mission cash"},
+  {"id": "sal", "name": "Sal, Don Carlo's nephew", "district": "little_sicily", "health": 1200, "drop": "silver_stiletto", "lieutenant": "+1 Attack per 10 crew"},
+  {"id": "russo_brothers", "name": "The Russo Brothers", "district": "bowery", "health": 4000, "drop": "twin_sawed_offs", "lieutenant": "+5% fight cash"},
+  {"id": "iron_lou", "name": "Iron Lou Bianchi", "district": "garment", "health": 8000, "drop": "iron_fist_vest", "lieutenant": "+5% Defense"},
+  {"id": "croupier", "name": "The Croupier", "district": "casino_row", "health": 15000, "drop": "loaded_dice", "lieutenant": "+5% racket income"},
+  {"id": "councilman_greer", "name": "Councilman Greer", "district": "uptown", "health": 30000, "drop": "armored_town_car", "lieutenant": "-10% Hospital cost"},
+  {"id": "commissioner", "name": "The Commissioner", "district": "city_hall", "health": 60000, "drop": "golden_badge", "lieutenant": "+10% all income"}
+]

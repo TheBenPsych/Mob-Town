@@ -1,0 +1,10 @@
+[
+  {"id": "fish_vendor", "district": "docks", "name": "Shake down a fish vendor", "energy": 1, "cash": [50, 100], "xp": 1, "crew": 1, "needs": [], "loot": [], "flavor": "Nice fish. Shame if it started swimming again."},
+  {"id": "pickpocket", "district": "docks", "name": "Pickpocket a tourist on the pier", "energy": 2, "cash": [100, 180], "xp": 2, "crew": 1, "needs": [], "loot": [], "flavor": "He wanted to see the real city. Now he has."},
+  {"id": "steal_crates", "district": "docks", "name": "Steal crates off a truck", "energy": 3, "cash": [200, 350], "xp": 3, "crew": 2, "needs": [], "loot": [], "flavor": "Says 'fragile' on the side. So were the guards."},
+  {"id": "bait_shop", "district": "docks", "name": "Lean on the bait shop owner", "energy": 4, "cash": [350, 550], "xp": 4, "crew": 2, "needs": ["brass_knuckles"], "loot": [], "flavor": "He'll pay. He's seen what happens to worms."},
+  {"id": "rob_bookie", "district": "docks", "name": "Rob a bookie", "energy": 5, "cash": [600, 900], "xp": 6, "crew": 2, "needs": ["getaway_sedan"], "loot": [], "flavor": "The odds were never in his favor."},
+  {"id": "card_game", "district": "docks", "name": "Fix the dockworkers' card game", "energy": 6, "cash": [800, 1200], "xp": 7, "crew": 3, "needs": [], "loot": [], "flavor": "Four aces. All of them yours."},
+  {"id": "watches", "district": "docks", "name": "Hijack a shipment of watches", "energy": 7, "cash": [1000, 1500], "xp": 8, "crew": 4, "needs": ["snub_38"], "loot": [{"item": "gaff_hook", "chance": 0.10}], "flavor": "Now you've got all the time in the world."},
+  {"id": "torch_boat", "district": "docks", "name": "Torch a rival's boat", "energy": 8, "cash": [1200, 1800], "xp": 10, "crew": 5, "needs": ["molotov"], "loot": [], "flavor": "It was a lovely boat. Was."}
+]

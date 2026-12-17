@@ -1,0 +1,15 @@
+[
+  {"id": "brass_knuckles", "name": "Brass Knuckles", "type": "weapon", "attack": 1, "defense": 0, "price": 150, "upkeep": 0, "level": 1},
+  {"id": "molotov", "name": "Molotov Cocktail", "type": "weapon", "attack": 4, "defense": 0, "price": 600, "upkeep": 0, "level": 1},
+  {"id": "snub_38", "name": "Snub-nose .38", "type": "weapon", "attack": 3, "defense": 1, "price": 1200, "upkeep": 10, "level": 1},
+  {"id": "pump_shotgun", "name": "Pump Shotgun", "type": "weapon", "attack": 5, "defense": 2, "price": 6000, "upkeep": 40, "level": 8},
+  {"id": "tommy_gun", "name": "Tommy Gun", "type": "weapon", "attack": 8, "defense": 2, "price": 25000, "upkeep": 100, "level": 15},
+  {"id": "gaff_hook", "name": "Gaff Hook", "type": "weapon", "attack": 2, "defense": 1, "price": 0, "upkeep": 0, "level": 1, "loot_only": true},
+  {"id": "silver_stiletto", "name": "Silver Stiletto", "type": "weapon", "attack": 6, "defense": 3, "price": 0, "upkeep": 0, "level": 1, "loot_only": true},
+  {"id": "leather_jacket", "name": "Leather Jacket", "type": "armor", "attack": 0, "defense": 2, "price": 400, "upkeep": 0, "level": 1},
+  {"id": "wool_overcoat", "name": "Wool Overcoat", "type": "armor", "attack": 0, "defense": 4, "price": 3000, "upkeep": 15, "level": 6},
+  {"id": "steel_vest", "name": "Steel-plate Vest", "type": "armor", "attack": 1, "defense": 7, "price": 20000, "upkeep": 80, "level": 18},
+  {"id": "bicycle", "name": "Delivery Bicycle", "type": "vehicle", "attack": 0, "defense": 1, "price": 300, "upkeep": 0, "level": 1},
+  {"id": "getaway_sedan", "name": "Getaway Sedan", "type": "vehicle", "attack": 2, "defense": 3, "price": 5000, "upkeep": 40, "level": 1},
+  {"id": "armored_truck", "name": "Armored Truck", "type": "vehicle", "attack": 3, "defense": 8, "price": 60000, "upkeep": 250, "level": 25}
+]

@@ -1,0 +1,22 @@
+# Godot cache and imports (rebuilt automatically)
+.godot/
+.import/
+*.translation
+
+# Export output
+build/
+*.apk
+*.aab
+*.exe
+*.pck
+*.zip
+
+# Secrets: NEVER commit these
+*.keystore
+*.jks
+export_credentials.cfg
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
