@@ -11,7 +11,7 @@
 - Autoloads in place: GameState (loads data/*.json and starting stats), Economy (XP curve, racket price, cash format), Timers, SaveSystem, RivalAI (placeholders).
 - Content data: config, districts, Docks missions, gear, rackets, bosses.
 - 18 automatic tests (XP curve, racket price, cash format, data files).
-- GitHub Actions builds a Windows .exe and Android .apk on every push, and publishes a Release for version tags.
+- GitHub Actions builds a Windows .exe and Android .apk on every push, and publishes a Release whenever the game version (config/version in project.godot) goes up.
 
 ### Decisions made
 
