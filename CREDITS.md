@@ -7,7 +7,7 @@
 
 ## Art
 
-- App icon: original, made for this project.
+- App icon and menu icons (assets/icons): original, made for this project.
 
 ## Engine
 

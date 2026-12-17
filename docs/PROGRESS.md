@@ -23,4 +23,14 @@
 
 - Day-one level 10 isn't reachable with the current numbers (see DESIGN.md, XP table). To fix with a balance simulator in Stage 3.
 
+## Menu redesign (v0.1.1) - 2026-12-17
+
+- New header with rank title ("Street Thug · Level 1").
+- Status panel with meter bars for Health, Energy, Stamina and XP, plus Bank and Favors.
+- Boss's Orders card on Home with a gold DO IT button.
+- Menu rows grouped into The Streets / The Family / The City, with icon medallions, SOON tags and chevrons.
+- Bottom navigation bar (Home, Missions, Fight, Mob, Profile).
+- 12 original icons (assets/icons), slide-in screen transitions, press bounce on buttons, nicer toast pop-up.
+- Rank titles added to data/config.json.
+
 ## Next: Stage 2 - Stats, timers, save/load

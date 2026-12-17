@@ -242,8 +242,16 @@ A **racket** is a business you own that pays hourly income. Price rises 10% for 
 
 ## 14. Look and feel
 
-- Status bar on top: Cash, Health, Energy, Stamina, Level/XP, with countdowns.
-- Big tappable menu rows below: Home, Missions, Fight, Hit List, Mob, Stockpile, Rackets, Bank, Hospital, Godfather, Profile.
+- Header: MOB TOWN wordmark between gold lines, with your rank and level under it.
+- Status panel: big gold Cash, Bank and Favors on the right, then meter bars for Health (red), Energy (gold), Stamina (steel blue) and XP, each with value and refill countdown.
+- Home screen: a **Boss's Orders** card (suggested next mission with a gold DO IT button), then big tappable menu rows grouped under Art Deco dividers:
+  - **The Streets:** Missions, Fight, Hit List
+  - **The Family:** Mob, Stockpile, Rackets
+  - **The City:** Bank, Hospital, Godfather, Profile
+- Each row: round gold medallion icon, title, one-line description, a SOON tag until its stage ships, keyboard hint (Windows only), chevron.
+- Bottom navigation bar: Home, Missions, Fight, Mob, Profile. The current tab glows gold.
+- Screens slide in from the right; buttons squish slightly when pressed.
+- Ranks by level: Street Thug (1), Associate (5), Soldier (10), Capo (20), Underboss (40), Consigliere (60), Don (80).
 - Mob noir theme:
 
 | Use | Color |

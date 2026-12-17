@@ -80,3 +80,12 @@ static func load_json(path: String) -> Variant:
 		push_error("Bad JSON in %s" % path)
 		return {}
 	return parsed
+
+
+## The player's rank title for their level (e.g. "Street Thug", "Capo", "Don").
+func rank_title() -> String:
+	var title := "Street Thug"
+	for r in config.get("ranks", []):
+		if level >= int(r.level):
+			title = r.title
+	return title
